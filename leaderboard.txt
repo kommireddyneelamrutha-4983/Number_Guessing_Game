@@ -1,6 +1,0 @@
-amrutha,100,Easy
-sravani,80,Easy
-sravani,90,Medium
-amrutha,30,Medium
-sravani,60,Hard
-amrutha,40,Hard

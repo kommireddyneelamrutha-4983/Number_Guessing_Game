@@ -1,3 +1,0 @@
-amrutha,Easy,40,true
-amrutha,Medium,0,false
-sravani,Hard,0,false
